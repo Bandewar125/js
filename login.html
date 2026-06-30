@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #b9e4e3;
+            text-align: left;
+            padding: 50px;
+        }
+
+        .login-container {
+            background-color: #efc8c8;
+            border-radius: 5px;
+            box-shadow: 10px 10px 10px rgba(19, 5, 5, 0.2);
+            padding: 60px;
+            width: 500px;
+            margin: 0 auto;
+        }
+
+        input[type="text"],
+        input[type="password"] {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 25px;
+            border: 1px solid #cae5ea;
+            border-radius: 3px;
+        }
+
+        button[type="Login Now"] {
+            background-color: #007bff;
+            width: 1000px;
+            color: #baddf2;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 3px;
+            cursor: pointer;
+        }
+
+        button[type="Login Now"]:hover {
+            background-color: hsl(14, 32%, 76%);
+        }
+    </style>
+</head>
+<body>
+    <div class="login-container">
+        <h2>Login</h2>
+        <form action="login.php" method="POST">
+            <label for="userName">User Name:</label>
+            <input type="text" id="userName" name="userName" required><br>
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required><br>
+            <input type="submit" value="Practice Login">
+        </form>
+    </div>
+</body>
+</html>
